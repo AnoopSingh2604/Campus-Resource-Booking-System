@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="CampusBookingSystem">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/CampusBookingSystem.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
